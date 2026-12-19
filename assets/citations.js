@@ -14,7 +14,7 @@
       const years = author.counts_by_year;
       if (!Array.isArray(years) || !years.length) throw new Error('No citation data');
       const sorted = years.filter(item => Number.isInteger(item.year) && Number.isInteger(item.cited_by_count) && item.cited_by_count >= 0)
-        .sort ( (a, b) => a.year - b.year);
+        .sort((a, b) => a.year - b.year);
       if (!sorted.length) throw new Error('No valid citation data');
       const max = Math.max(...sorted.map(item => item.cited_by_count), 1);
       const list = document.createElement('ul');
@@ -27,13 +27,13 @@
         const count = document.createElement('span');
         year.textContent = item.year;
         track.className = 'citation-track';
-        track.setAttribute('aria-hidden', 'true');
+        bar.setAttribute('aria-hidden', 'true');
         bar.className = 'citation-bar';
-        bar.style.width = `${item.cited_by_count / max * 100}%`;
-        track.append(bar);
+        bar.style.height = `${item.cited_by_count / max * 85}%`;
         count.textContent = item.cited_by_count;
         count.setAttribute('aria-label', `${item.cited_by_count} ${spanish ? 'citas' : 'citations'}`);
-        row.append(year, track, count);
+        track.append(count, bar);
+        row.append(track, year);
         list.append(row);
       }
       chart.replaceChildren(list);

@@ -1,27 +1,36 @@
 .citation-chart {
+  display: flex;
+  align-items: end;
+  gap: .35rem;
   list-style: none;
-  padding: 0;
-  max-width: 38rem;
+  margin: 0;
+  padding: .5rem 0;
+  overflow-x: auto;
 }
 
 .citation-chart li {
-  display: grid;
-  grid-template-columns: 3.2rem minmax(0, 1fr) 3rem;
-  align-items: center;
-  gap: .6rem;
-  margin: .3rem 0;
+  flex: 1 0 2.5rem;
+  max-width: 4rem;
+  text-align: center;
+  font-size: .8rem;
   font-variant-numeric: tabular-nums;
 }
 
 .citation-track {
-  background: #edf1f5;
-  height: 1rem;
-  border-radius: .2rem;
-  overflow: hidden;
+  display: flex;
+  height: 14rem;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  border-bottom: 1px solid #adb5bd;
+}
+
+.citation-track > span:first-child {
+  padding-bottom: .15rem;
 }
 
 .citation-bar {
   display: block;
-  height: 100%;
+  width: 75%;
   background: #0d6efd;
 }
