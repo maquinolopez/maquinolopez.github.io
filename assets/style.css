@@ -1,0 +1,27 @@
+.citation-chart {
+  list-style: none;
+  padding: 0;
+  max-width: 38rem;
+}
+
+.citation-chart li {
+  display: grid;
+  grid-template-columns: 3.2rem minmax(0, 1fr) 3rem;
+  align-items: center;
+  gap: .6rem;
+  margin: .3rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.citation-track {
+  background: #edf1f5;
+  height: 1rem;
+  border-radius: .2rem;
+  overflow: hidden;
+}
+
+.citation-bar {
+  display: block;
+  height: 100%;
+  background: #0d6efd;
+}
