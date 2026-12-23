@@ -34,3 +34,28 @@
   width: 75%;
   background: #0d6efd;
 }
+
+.citation-panel {
+  border: 1px solid #dee2e6;
+  border-radius: .5rem;
+  padding: 1rem;
+  background: #fff;
+}
+
+.citation-panel p {
+  font-size: .8rem;
+  line-height: 1.4;
+}
+
+.citation-panel .citation-chart {
+  gap: .12rem;
+}
+
+.citation-panel .citation-chart li {
+  flex: 1 0 1.25rem;
+  font-size: .6rem;
+}
+
+.citation-panel .citation-track {
+  height: 9rem;
+}
